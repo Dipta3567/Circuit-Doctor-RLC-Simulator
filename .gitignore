@@ -1,0 +1,33 @@
+# Installed packages and build output (npm install / npm run build make these again)
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Secrets: none are needed today, but never commit them
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Private study notes: stay on this computer, never on GitHub
+LEARNING.md
+
+# PDF files: never on GitHub
+*.pdf
+*.PDF
+
+# Claude Code local files
+.claude/launch.json
+.claude/settings.local.json
+.claude/worktrees/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
