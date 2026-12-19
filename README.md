@@ -2,6 +2,8 @@
 
 An interactive, browser-based simulator for the transient response of a series RLC circuit that compares the Euler, Heun and RK4 ODE solvers against the exact solution.
 
+**⚡ Live demo: [circuit-doctor-rlc-simulator.diptadhor2002.workers.dev](https://circuit-doctor-rlc-simulator.diptadhor2002.workers.dev/)** (hosted on Cloudflare Workers)
+
 Users set R, L and C, choose an input voltage, and see the capacitor voltage and loop current computed by three numerical methods side by side. The app reports each method's error, runtime and step count, and shows where each method's step size makes it unstable. All computation runs in the browser; there is no backend.
 
 ## Features
@@ -72,8 +74,8 @@ No database, API keys or other services are required.
 ### Windows (PowerShell)
 
 ```powershell
-git clone <your-repo-url>
-cd <repo-folder>
+git clone https://github.com/Dipta3567/Circuit-Doctor-RLC-Simulator.git
+cd Circuit-Doctor-RLC-Simulator
 node -v
 npm install
 ```
@@ -81,8 +83,8 @@ npm install
 ### macOS / Linux
 
 ```bash
-git clone <your-repo-url>
-cd <repo-folder>
+git clone https://github.com/Dipta3567/Circuit-Doctor-RLC-Simulator.git
+cd Circuit-Doctor-RLC-Simulator
 node -v
 npm install
 ```
